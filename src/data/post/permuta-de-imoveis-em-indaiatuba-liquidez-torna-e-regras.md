@@ -1,97 +1,56 @@
 ---
 publishDate: 2026-09-14
+updateDate: 2026-12-27
 author: "Imobiliária Saber"
 title: "Permuta em Indaiatuba: A Verdade Sobre Liquidez, Torna e Avaliação Real"
-excerpt: "A permuta não é uma simples troca de chaves. Entenda como a liquidez do seu imóvel, o desconto de giro e a torna definem o sucesso da negociação."
-description: "Descubra como funciona a permuta de imóveis em Indaiatuba: cálculo da torna, precificação de mercado, liquidez por bairro e checklist documental."
-category: "Inteligência Imobiliária"
+excerpt: "Permuta não é troca de chaves: são duas vendas ao mesmo tempo, com ITBI dos dois lados. Em Indaiatuba, o ITBI é de 2% até R$ 576.300 e 2,5% sobre o que passar disso (Lei Complementar 102/2023, UFESP de 2026). E 2026 mudou a regra do jogo: a Lei Complementar 227/2026 mexeu na base do ITBI e o Decreto 13.194/2026 tratou da torna no novo IBS/CBS, com efeitos a partir de 2027."
+description: "Permuta de imóveis em Indaiatuba: como funcionam liquidez, torna e avaliação, o ITBI dos dois lados com as alíquotas da Lei Complementar 102/2023 e o que a Lei Complementar 227/2026 e o Decreto 13.194/2026 mudaram."
+category: "Dinheiro e contas"
 tags:
- - permuta-imobiliaria
- - mercado-imobiliario-indaiatuba
- - negociacao-imobiliaria
- - gestao-patrimonial
+  - indaiatuba
+  - permuta
+  - itbi
+  - negociacao
+imoveis:
+  titulo: "Casas e apartamentos à venda em Indaiatuba"
+  explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
+  bairros: []
+  temaSecoes: ["casas-condominio", "apartamentos"]
+  limite: 6
+  whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-<p>A tentativa de trocar de residência costuma começar com uma expectativa simplificada: encontrar o imóvel dos sonhos, oferecer a propriedade atual como parte do pagamento e acertar apenas a diferença. A frustração surge logo nas primeiras conversas com proprietários e corretores: propostas recusadas de imediato, contrapropostas com deságios agressivos e a sensação incômoda de que o patrimônio construído ao longo de anos está sendo desvalorizado pelo mercado.</p>
+Permuta funciona quando os dois imóveis são avaliados pelo preço de venda real, a torna cobre a diferença em dinheiro e cada lado paga o seu ITBI — porque, para o imposto, permuta são duas transmissões, não uma. Em Indaiatuba, esse ITBI é de 2% sobre a base até 15.000 UFESPs (R$ 576.300, com a UFESP de 2026 a R$ 38,42) e de 2,5% sobre a parte que passar disso, conforme a Lei Complementar Municipal 102/2023. Quem entra na conversa achando que troca sem torna é troca sem imposto desiste na hora da guia.
 
-<p>A crença comum de que a permuta imobiliária funciona como uma simples troca física de chaves ignora a mecânica financeira da transação. Quem vende um imóvel bem localizado não busca acumular outro endereço para administrar; o proprietário procura liquidez financeira. Quando você oferece um bem como fração de pagamento, está transferindo para o vendedor o trabalho, os custos fixos e o risco de revendê-lo no futuro.</p>
+O texto antigo explicava a liquidez sem citar uma lei. Esta atualização traz o que mudou de verdade em 2026: a Lei Complementar Federal 227/2026 reescreveu as regras do ITBI no Código Tributário Nacional, e o Decreto 13.194/2026, com a Resolução CGIBS 23/2026, tratou da apuração da torna nas permutas dentro do novo IBS/CBS, com efeitos a partir de 2027.
 
-<h2>A mecânica da permuta: o desconto de liquidez e a torna</h2>
+## O que mudou em 2026
 
-<p>Em bairros consolidados e de alta procura em Indaiatuba — como o Jardim Pau Preto, a Cidade Nova ou as imediações do Parque Ecológico —, a dinâmica de negociação é rápida porque os ativos têm demanda contínua. Quando um comprador tenta inserir um imóvel de menor liquidez nessa equação, a matemática precisa compensar o vendedor do outro lado.</p>
+| O que é | O que mudou | Fonte |
+|---|---|---|
+| Base de cálculo do ITBI | A Lei Complementar 227/2026, de janeiro de 2026, passou a definir no Código Tributário Nacional que a base é o valor do imóvel em condições normais de mercado, com direito de contestação pelo contribuinte | Lei Complementar 227/2026 (art. 38 do CTN) |
+| Torna na permuta, no novo sistema | O Decreto 13.194/2026 e a Resolução CGIBS 23/2026, de 2 de dezembro de 2026, esclareceram a apuração da torna em permutas para o IBS/CBS, com efeitos observados a partir de 2027 | Diário Oficial, edição extra de 02/12/2026 |
+| Momento do ITBI | Segue valendo: o imposto nasce com o registro da transmissão no Cartório de Registro de Imóveis, não na assinatura do compromisso | STF, Tema 1124 |
+| ITBI em Indaiatuba | 2% até R$ 576.300 de base e 2,5% sobre o excedente, para cada imóvel transmitido | Lei Complementar Municipal 102/2023 e UFESP 2026 de R$ 38,42 |
 
-<p>Três engrenagens definem a viabilidade de uma operação com permuta no município:</p>
+Um exemplo com os números de Indaiatuba: trocar uma casa de R$ 800 mil por um apartamento de R$ 650 mil, com torna de R$ 150 mil, gera ITBI de R$ 17.118,50 para quem recebe a casa e de R$ 13.368,50 para quem recebe o apartamento — R$ 30.487 no total, antes de escritura e registro dos dois lados. É esse custo, somado ao tempo de revenda do imóvel recebido, que explica por que vendedor pede desconto para aceitar permuta.
 
-<ul>
- <li><strong>O custo do tempo de revenda:</strong> o vendedor que aceita um imóvel como parte do valor precisa considerar o intervalo até encontrar um terceiro comprador. Durante esse período, o bem continuará gerando despesas de IPTU, conservação e taxa condominial;</li>
- <li><strong>Precificação com margem de giro:</strong> exigir que o vendedor absorva o seu imóvel pelo preço máximo de tabela inviabiliza o negócio. Para que a operação faça sentido a quem recebe, o bem dado em permuta precisa entrar por um valor que viabilize sua revenda rápida no mercado aberto;</li>
- <li><strong>A realidade da torna:</strong> a permuta pura ("100%", sem envolver dinheiro) é uma exceção estatística rara. A regra do mercado é a permuta com torna, em que uma parcela expressiva é quitada em moeda corrente para liquidar compromissos do vendedor.</li>
-</ul>
+## Liquidez: por que o seu imóvel não entra pelo preço do anúncio
 
-<h2>Trade-offs de liquidez: o que o mercado aceita e o que rejeita</h2>
+Quem recebe um imóvel em permuta está comprando duas vezes: fica com a casa nova e com o trabalho de vender a que recebeu, pagando IPTU e taxa de condomínio enquanto ela não vende. Por isso, na nossa prática, o imóvel dado em permuta entra pela avaliação de venda rápida, e não pelo maior preço anunciado do bairro. Não é desvalorização do seu patrimônio: é o preço do tempo e do custo de giro de quem recebe.
 
-<p>A facilidade de aceitação de um imóvel como moeda de troca varia drasticamente conforme a tipologia e a localização na malha urbana de Indaiatuba:</p>
+A torna é a parte que equilibra a conta. Permuta com torna pequena sobre um imóvel de liquidez baixa raramente fecha; permuta entre dois imóveis de procura parecida, com torna honesta, fecha. Em Indaiatuba, os anúncios de dezembro de 2026 mostram essa disposição por escrito: há proprietários em condomínios fechados declarando que aceitam imóvel de menor valor como parte de pagamento, em geral até uma parte do total — sinal de que a permuta existe, mas sempre com limite.
 
-<table>
- <thead>
- <tr>
- <th>Perfil do Imóvel Oferecido</th>
- <th>Comportamento na Negociação</th>
- <th>Margem de Aceitação</th>
- </tr>
- </thead>
- <tbody>
- <tr>
- <td><strong>Apartamentos compactos centrais e casas próximas a serviços</strong></td>
- <td>Alta procura para locação e revenda; funcionam quase como reserva de liquidez.</td>
- <td>Aceitos com menor margem de desconto por terem saída previsível no mercado local.</td>
- </tr>
- <tr>
- <td><strong>Lotes planos em condomínios já consolidados</strong></td>
- <td>Interesse frequente de investidores e famílias que buscam construir sem demora.</td>
- <td>Aceitação viável, desde que avaliados pelo valor real de fechamento, sem ágio especulativo.</td>
- </tr>
- <tr>
- <td><strong>Terrenos com declive severo ou em loteamentos abertos distantes</strong></td>
- <td>Baixa velocidade de saída; exigem obras caras de fundação ou dependem de carro para tudo.</td>
- <td>Recusa sistemática ou exigência de deságios severos para viabilizar o risco do vendedor.</td>
- </tr>
- <tr>
- <td><strong>Imóveis comerciais antigos ou sem estacionamento</strong></td>
- <td>Demanda restrita a nichos específicos, exigindo reformas estruturais para novas atividades.</td>
- <td>Raramente aceitos em permutas residenciais convencionais devido à complexidade de giro.</td>
- </tr>
- </tbody>
-</table>
+Antes de oferecer o seu imóvel, vale ler como funciona a [compra de casa usada em Indaiatuba e o que conferir](/blog/comprar-casa-usada-em-indaiatuba-o-que-conferir-para-nao-ter-surpresa/) e [como escolher imobiliária em Indaiatuba com segurança jurídica](/blog/como-escolher-imobiliaria-em-indaiatuba-seguranca-juridica/). Para comparar preço de verdade entre bairros, o texto de referência é o [comparativo de bairros de Indaiatuba, com preço e perfil](/blog/comparativo-de-bairros-de-indaiatuba-preco-e-perfil/).
 
-<p>O que determina a força da sua proposta não é o apego emocional ao seu imóvel atual, mas a velocidade com que o vendedor conseguirá transformar aquele ativo em dinheiro líquido.</p>
+## O que conferir antes de fechar
 
-<h2>Quando a proposta com permuta NÃO deve ser feita</h2>
+São três conferências, todas no papel, antes de qualquer assinatura.
 
-<p>Insistir em compor o pagamento com permuta <strong>não</strong> trará resultados positivos se você:</p>
+1. **A avaliação dos dois imóveis pelo mesmo critério.** Preço de venda real dos dois lados, com anúncios comparáveis do mesmo bairro e do mesmo mês — nunca o seu pelo teto e o dele pelo piso.
+2. **O ITBI dos dois lados, calculado antes.** Com as alíquotas de Indaiatuba sobre cada imóvel, e a matrícula atualizada dos dois, sem ônus escondido.
+3. **O que a Imobiliária Saber confere por você.** A escritura de permuta com a torna declarada, o ganho de capital na parte da torna conforme a regra da Receita Federal e o efeito do Decreto 13.194/2026 se o contrato atravessar para 2027.
 
-<ul>
- <li>Não aceita aplicar nenhum deságio sobre o valor venal ou de anúncio do seu imóvel atual, exigindo cotação máxima de tabela cheia;</li>
- <li>Possui pendências documentais graves (como falta de habite-se, ausência de averbação da construção na matrícula ou contrato de gaveta não regularizado);</li>
- <li>Tenta empurrar um imóvel de valor superior ao bem que deseja adquirir, esperando receber troco em dinheiro do vendedor.</li>
-</ul>
+Permuta serve a quem quer trocar de casa sem esperar vender primeiro e aceita que o imóvel dele entre pelo valor de giro. Não serve a quem precisa do valor cheio do imóvel atual para a próxima compra fechar: nesse caso, vender primeiro, mesmo esperando mais, entrega mais dinheiro na mão.
 
-<h2>Checklist de auditoria patrimonial antes de propor permuta</h2>
-
-<p>Antes de redigir uma oferta de compra condicionada à dação do seu imóvel em Indaiatuba, faça esta revisão técnica obrigatória:</p>
-
-<ol>
- <li><strong>Auditoria da matrícula atualizada:</strong> solicite a certidão no Cartório de Registro de Imóveis e confirme se toda a metragem construída está devidamente averbada, sem penhoras ou averbações premonitórias. Imóvel sem averbação impede que o futuro comprador utilize financiamento bancário para pagar a torna.</li>
- <li><strong>Avaliação de liquidez de mercado:</strong> consulte profissionais que atuam na região do seu imóvel e descubra por qual valor as propriedades semelhantes foram realmente vendidas nos últimos meses, e não pelo preço que estão anunciadas na internet.</li>
- <li><strong>Planejamento tributário de ganho de capital:</strong> consulte um contador ou advogado imobiliário para calcular o impacto do Imposto de Renda sobre eventual ganho de capital decorrente da operação, verificando a aplicabilidade de regras de isenção residencial.</li>
- <li><strong>Simulação da capacidade de pagamento da torna:</strong> certifique-se de que a parte a ser paga em dinheiro (seja por recursos próprios ou crédito imobiliário aprovado) está totalmente disponível para desembolso imediato.</li>
- <li><strong>Termômetro de interesse do vendedor:</strong> antes de gastar tempo elaborando contratos complexos, investigue se o proprietário do imóvel de destino tem interesse real em receber patrimônio físico ou se ele precisa de liquidez integral para partilhas ou investimentos.</li>
-</ol>
-
-<blockquote>
- <p>Na negociação imobiliária, o seu imóvel só tem o valor que a facilidade de vendê-lo permite: quem não aceita a matemática da liquidez acaba travado na própria casa.</p>
-</blockquote>
-
-<h2>Consequência para a sua estratégia imobiliária</h2>
-
-<p>Ao planejar um salto patrimonial em Indaiatuba, encare a permuta como uma ferramenta de composição financeira, e não como um atalho automático. Se o seu imóvel atual possui liquidez restrita, muitas vezes é financeiramente mais vantajoso colocá-lo à venda separadamente — mesmo que por um valor de liquidação controlada — e ingressar na negociação do imóvel desejado com recursos à vista, conquistando poder de barganha real para obter os melhores descontos do mercado.</p>
+Imobiliária Saber (CRECI/SP 37538-J)
