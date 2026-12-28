@@ -16,7 +16,7 @@ imoveis:
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-Morar no Jardim Belo Horizonte é morar em casa de rua, em terreno de 150 m², num bairro aberto de Indaiatuba sem taxa de condomínio, onde fica o Terminal Rodoviário da cidade. Em dezembro de 2026, as casas de 2 e 3 quartos anunciadas no bairro ficam entre R$ 650 mil e R$ 900 mil. A nossa posição é direta: nesta faixa, o bairro entrega casa de família pronta, com quintal e área gourmet, por menos do que pedem os bairros mais disputados da cidade.
+Morar no Jardim Belo Horizonte é morar num bairro aberto de Indaiatuba sem taxa de condomínio, onde fica o Terminal Rodoviário da cidade. Em dezembro de 2026, as casas de 2 e 3 quartos anunciadas no bairro ficam entre R$ 650 mil e R$ 900 mil. A nossa posição é direta: nesta faixa, o bairro entrega casa de família pronta, com quintal e área gourmet, por menos do que pedem os bairros mais disputados da cidade.
 
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
