@@ -148,6 +148,10 @@ const oferta = OFERTAS[intencao];
   var API_INSCREVER = 'https://saber.imb.br/api/kit-inscrever';
   var API_ATUAIS = 'https://saber.imb.br/api/vip-atuais';
 
+  /**
+   * @param {Element} aside
+   * @param {number[]} tagsSel
+   */
   function montarAtuais(aside, tagsSel) {
     var secao = aside.querySelector('.captacao-atuais');
     var lista = aside.querySelector('.captacao-atuais-lista');
@@ -156,7 +160,7 @@ const oferta = OFERTAS[intencao];
       .then(function (r) {
         return r.json();
       })
-      .then(function (d) {
+      .then(function (/** @type {any} */ d) {
         if (!d.grupos || !d.grupos.length) return;
         d.grupos.forEach(function (g) {
           if (g.imoveis && g.imoveis.length) {
@@ -227,8 +231,8 @@ const oferta = OFERTAS[intencao];
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var aside = form.closest('aside');
-      var input = form.querySelector('input[type="email"]');
-      var btn = form.querySelector('button[type="submit"]');
+      var input = /** @type {HTMLInputElement | null} */ (form.querySelector('input[type="email"]'));
+      var btn = /** @type {HTMLButtonElement | null} */ (form.querySelector('button[type="submit"]'));
       var rotulo = form.querySelector('.captacao-btn-rotulo');
       var erro = form.querySelector('.captacao-erro');
       var email = input ? input.value.trim() : '';
@@ -239,7 +243,7 @@ const oferta = OFERTAS[intencao];
           return parseInt(c.value, 10);
         });
       var textoOriginal = rotulo ? rotulo.textContent : '';
-      btn.disabled = true;
+      if (btn) btn.disabled = true;
       if (rotulo) rotulo.textContent = 'Enviando...';
       if (erro) erro.classList.add('hidden');
       fetch(API_INSCREVER, {
@@ -257,7 +261,7 @@ const oferta = OFERTAS[intencao];
           }
         })
         .catch(function () {
-          btn.disabled = false;
+          if (btn) btn.disabled = false;
           if (rotulo) rotulo.textContent = textoOriginal;
           if (erro) erro.classList.remove('hidden');
         });
