@@ -42,6 +42,17 @@ export const TABELA_URL = '/blog/tabela-conferida';
 // Botao diz o ganho, nao "enviar". Sem promessa falsa: nada de
 // ver antes dos outros, frequencia, gratis, nem preco conferido
 // de todos (conferido e so quem confirmou, e isso a lista mostra).
+// Lista VIP (Diego, 2026-12-30): a promessa do cartao mudou. Sai a
+// promessa antiga (separar os imoveis certos e avisar das boas
+// opcoes) e entra a previa de 48 horas: quem se cadastra recebe os
+// imoveis novos de Indaiatuba 48 horas antes de eles irem ao ar, so
+// os do perfil marcado no formulario. A proibicao antiga de prometer
+// ver antes dos outros caiu porque a previa virou processo de
+// verdade: a etiqueta Lista VIP (28052609) entra em toda inscricao,
+// junto da etiqueta do filtro, e a previa sai filtrada pelo perfil
+// antes da publicacao aberta. O guia do Terra Nobre que a tarefa 171
+// do CRM pedia para a opcao de condominio nao entra: a opcao de
+// condominio passa a valer pela mesma promessa da previa.
 const CARTAO = {
   // O titulo continua resolvido aqui: o plugin do cartao
   // intermediario (frontmatter.ts) e o componente usam oferta.titulo
@@ -53,11 +64,11 @@ const CARTAO = {
   // A segunda parte do titulo ("Seu novo lar pode estar aqui") e
   // texto de Diego em 2026-12-22.
   titulo: UNIDADES_FMT
-    ? `${UNIDADES_FMT} imóveis em Indaiatuba. Seu novo lar pode estar aqui`
-    : 'Imóveis em Indaiatuba. Seu novo lar pode estar aqui',
+    ? `${UNIDADES_FMT} imóveis em Indaiatuba. Os novos, você vê 48 horas antes`
+    : 'Imóveis em Indaiatuba. Os novos, você vê 48 horas antes',
   texto:
-    'Marque o que você procura e a gente separa os imóveis certos: foto, bairro e preço, direto no seu e-mail. Você fica sabendo das boas opções em dois minutos, sem passar horas procurando.',
-  chamada: 'Quero ver os imóveis',
+    'Entre para a Lista VIP da Imobiliária Saber: marque o que você procura e receba os imóveis novos de Indaiatuba 48 horas antes de eles irem ao ar, só os do seu perfil: foto, bairro e preço, direto no seu e-mail.',
+  chamada: 'Quero entrar na Lista VIP',
 };
 
 export const OFERTAS: Record<Intencao, { titulo: string; texto: string; chamada: string }> = {

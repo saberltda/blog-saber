@@ -27,6 +27,11 @@ import { OFERTAS, TABELA_URL, TEMAS_BUSCA, type Intencao } from '~/utils/captaca
 // acrescentar as cinco etiquetas no painel do FormBlogSaber e passo
 // de navegador, para o Kit reconhecer as etiquetas novas no envio.
 
+// Lista VIP (Diego, 2026-12-30): a etiqueta Lista VIP (28052609)
+// entra em toda inscricao por um campo escondido tags[], no mesmo
+// caminho das cinco etiquetas do filtro. A promessa do cartao (em
+// src/utils/captacao.ts) passou a ser a previa de 48 horas.
+
 export interface Props {
   intencao?: Intencao;
   id?: string;
@@ -57,6 +62,7 @@ const oferta = OFERTAS[intencao];
       placeholder="Digite aqui o seu e-mail..."
       class="w-full rounded-md border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-3 text-[0.95rem] dark:text-slate-100 mb-4"
     />
+    <input type="hidden" name="tags[]" value="28052609" />
     <fieldset class="mb-4">
       <legend class="text-[0.95rem] font-semibold dark:text-slate-100 mb-2">O que você procura?</legend>
       {
