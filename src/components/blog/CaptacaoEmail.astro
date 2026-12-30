@@ -148,6 +148,24 @@ const oferta = OFERTAS[intencao];
   const API_INSCREVER = 'https://saber.imb.br/api/kit-inscrever';
   const API_ATUAIS = 'https://saber.imb.br/api/vip-atuais';
 
+  interface VipImovel {
+    id: string;
+    titulo: string;
+    bairro: string | null;
+    preco: number;
+    foto: string | null;
+    url: string;
+  }
+  interface VipGrupo {
+    rotulo: string;
+    vazio: string;
+    total: number;
+    imoveis: VipImovel[];
+  }
+  interface VipResposta {
+    grupos: VipGrupo[];
+  }
+
   function montarAtuais(aside: Element, tagsSel: number[]) {
     const secao = aside.querySelector('.captacao-atuais');
     const lista = aside.querySelector('.captacao-atuais-lista');
@@ -156,9 +174,9 @@ const oferta = OFERTAS[intencao];
       .then(function (r) {
         return r.json();
       })
-      .then(function (d: any) {
+      .then(function (d: VipResposta) {
         if (!d.grupos || !d.grupos.length) return;
-        d.grupos.forEach(function (g: any) {
+        d.grupos.forEach(function (g: VipGrupo) {
           if (g.imoveis && g.imoveis.length) {
             const h = document.createElement('p');
             h.className = 'font-semibold text-[0.95rem] dark:text-slate-100 mt-4 mb-2';
@@ -166,7 +184,7 @@ const oferta = OFERTAS[intencao];
             lista.appendChild(h);
             const grade = document.createElement('div');
             grade.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
-            g.imoveis.forEach(function (im: any) {
+            g.imoveis.forEach(function (im: VipImovel) {
               const a = document.createElement('a');
               a.href = im.url;
               a.className =
@@ -233,11 +251,10 @@ const oferta = OFERTAS[intencao];
       const erro = form.querySelector('.captacao-erro');
       const email = input ? input.value.trim() : '';
       if (!email) return;
-      const tags: number[] = Array.prototype.slice
-        .call(form.querySelectorAll('input[name="tags[]"]:checked'))
-        .map(function (c: any) {
-          return parseInt(c.value, 10);
-        });
+      const marcados = form.querySelectorAll<HTMLInputElement>('input[name="tags[]"]:checked');
+      const tags: number[] = Array.from(marcados).map(function (c) {
+        return parseInt(c.value, 10);
+      });
       const textoOriginal = rotulo ? rotulo.textContent : '';
       if (btn) btn.disabled = true;
       if (rotulo) rotulo.textContent = 'Enviando...';
