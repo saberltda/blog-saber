@@ -16,21 +16,35 @@ import { OFERTAS, TABELA_URL, TEMAS_BUSCA, type Intencao } from '~/utils/captaca
 //
 // Agora o formulario e nosso, escrito na pagina: as cinco opcoes
 // aparecem em todo lugar, artigo e pagina de busca, com o tema da
-// pagina ja marcado quando e pagina de busca. O envio vai direto
-// para o mesmo FormBlogSaber no Kit (formulario 8984117, o mesmo
-// endereco e os mesmos campos que o formulario do Kit mandava:
-// email_address e tags[] com o numero da etiqueta). A confirmacao
-// em duas etapas continua sendo do Kit.
+// pagina ja marcado quando e pagina de busca. O envio e por script
+// ao Worker, que inscreve no mesmo FormBlogSaber (8984117) pela
+// API do Kit — ver a nota da migracao abaixo.
 //
 // Pendente no painel do Kit: o formulario la ainda tem as tres
 // caixas antigas. A API do Kit nao edita formulario (so lista), entao
 // acrescentar as cinco etiquetas no painel do FormBlogSaber e passo
 // de navegador, para o Kit reconhecer as etiquetas novas no envio.
 
-// Lista VIP (Diego, 2026-12-30): a etiqueta Lista VIP (28052609)
-// entra em toda inscricao por um campo escondido tags[], no mesmo
-// caminho das cinco etiquetas do filtro. A promessa do cartao (em
-// src/utils/captacao.ts) passou a ser a previa de 48 horas.
+// Lista VIP (Diego, 2026-12-30): a promessa do cartao (em
+// src/utils/captacao.ts) passou a ser a previa de 48 horas, e toda
+// inscricao ganha a etiqueta Lista VIP (28052609) alem da do
+// filtro — quem aplica e o Worker, no servidor (ver a nota da
+// migracao abaixo).
+
+// MIGRACAO DO ENVIO (Diego, 2026-12-30): Diego autorizou padronizar
+// o blog no mesmo caminho do site. O envio agora e por script para
+// o Worker (POST https://saber.imb.br/api/kit-inscrever), que
+// inscreve no mesmo FormBlogSaber (8984117) pela API do Kit,
+// aplicando a etiqueta do filtro marcado e a Lista VIP (28052609)
+// no servidor — por isso o campo escondido tags[] da Lista VIP
+// saiu: quem acrescenta e o handler, nao o formulario. A tela de
+// sucesso e nossa, igual a do site: confirmacao do cadastro e, na
+// hora, os imoveis atuais do perfil marcado (GET
+// https://saber.imb.br/api/vip-atuais). A confirmacao em duas
+// etapas continua sendo do Kit, pelo e-mail. Antes desta migracao
+// o formulario mandava POST nativo direto ao Kit e o navegador
+// saia para o fluxo deles, sem tela de sucesso nossa — era a
+// pendencia registrada na tarefa 174 do CRM.
 
 export interface Props {
   intencao?: Intencao;
@@ -52,7 +66,33 @@ const oferta = OFERTAS[intencao];
   </h2>
   <p class="text-[0.95rem] leading-relaxed text-muted dark:text-slate-400 mb-4">{oferta.texto}</p>
 
-  <form action="https://app.kit.com/forms/8984117/subscriptions" method="post">
+  <div class="captacao-sucesso hidden">
+    <div
+      class="rounded-md border px-4 py-4 text-center text-[0.95rem] leading-relaxed"
+      style="background:#d3fbeb; border-color:#10bf7a; color:#0c905c;"
+    >
+      <strong>Pronto!</strong> Você entrou na Lista VIP. Confira seu e-mail para confirmar o cadastro: é por ele que as prévias
+      chegam, 48 horas antes de os imóveis irem ao ar. Se não chegar em alguns minutos, olhe a caixa de Spam.
+    </div>
+    <div class="captacao-atuais hidden mt-4">
+      <h3 class="text-base font-bold font-heading dark:text-slate-100 mb-1">
+        Enquanto isso, veja o que já está à venda no seu perfil
+      </h3>
+      <p class="text-sm leading-relaxed text-muted dark:text-slate-400 mb-2">
+        Estes são os de agora. Os novos, você recebe 48 horas antes de eles irem ao ar.
+      </p>
+      <div class="captacao-atuais-lista"></div>
+    </div>
+  </div>
+
+  <form class="captacao-form">
+    <div
+      class="captacao-erro hidden mb-4 rounded-md border px-3 py-3 text-center text-sm"
+      style="background:#fde8e2; border-color:#f2643b; color:#ea4110;"
+      role="alert"
+    >
+      Ocorreu um erro ao cadastrar. Verifique o e-mail digitado e tente novamente.
+    </div>
     <label class="sr-only" for={`${id}-email`}>Seu e-mail</label>
     <input
       id={`${id}-email`}
@@ -62,7 +102,6 @@ const oferta = OFERTAS[intencao];
       placeholder="Digite aqui o seu e-mail..."
       class="w-full rounded-md border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-3 text-[0.95rem] dark:text-slate-100 mb-4"
     />
-    <input type="hidden" name="tags[]" value="28052609" />
     <fieldset class="mb-4">
       <legend class="text-[0.95rem] font-semibold dark:text-slate-100 mb-2">O que você procura?</legend>
       {
@@ -85,7 +124,7 @@ const oferta = OFERTAS[intencao];
       class="w-full rounded-md px-6 py-3 font-semibold text-white"
       style="background-color: #098B18; color: #ffffff;"
     >
-      {oferta.chamada}
+      <span class="captacao-btn-rotulo">{oferta.chamada}</span>
     </button>
     <p class="text-xs text-muted dark:text-slate-500 mt-3 text-center">
       Nós respeitamos sua privacidade. Você pode remover o seu cadastro a qualquer momento.
@@ -98,3 +137,147 @@ const oferta = OFERTAS[intencao];
     (CRECI/SP 37538-J).
   </p>
 </aside>
+
+<script>
+  // Envio por script ao Worker (ver a nota da migracao no topo do
+  // componente). Igual ao formulario do site: inscreve pelo
+  // /api/kit-inscrever e, no sucesso, mostra a confirmacao e os
+  // imoveis atuais do perfil vindos de /api/vip-atuais. Se a busca
+  // dos atuais falhar, o sucesso continua valendo sem a lista — a
+  // inscricao ja foi feita.
+  const API_INSCREVER = 'https://saber.imb.br/api/kit-inscrever';
+  const API_ATUAIS = 'https://saber.imb.br/api/vip-atuais';
+
+  interface VipImovel {
+    id: string;
+    titulo: string;
+    bairro: string | null;
+    preco: number;
+    foto: string | null;
+    url: string;
+  }
+  interface VipGrupo {
+    rotulo: string;
+    vazio: string;
+    total: number;
+    imoveis: VipImovel[];
+  }
+  interface VipResposta {
+    grupos: VipGrupo[];
+  }
+
+  function montarAtuais(aside: Element, tagsSel: number[]) {
+    const secao = aside.querySelector('.captacao-atuais');
+    const lista = aside.querySelector('.captacao-atuais-lista');
+    if (!secao || !lista) return;
+    fetch(API_ATUAIS + '?tags=' + tagsSel.join(','))
+      .then(function (r) {
+        return r.json();
+      })
+      .then(function (d: VipResposta) {
+        if (!d.grupos || !d.grupos.length) return;
+        d.grupos.forEach(function (g: VipGrupo) {
+          if (g.imoveis && g.imoveis.length) {
+            const h = document.createElement('p');
+            h.className = 'font-semibold text-[0.95rem] dark:text-slate-100 mt-4 mb-2';
+            h.textContent = g.rotulo;
+            lista.appendChild(h);
+            const grade = document.createElement('div');
+            grade.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
+            g.imoveis.forEach(function (im: VipImovel) {
+              const a = document.createElement('a');
+              a.href = im.url;
+              a.className =
+                'block rounded-xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden hover:opacity-90';
+              if (im.foto) {
+                const img = document.createElement('img');
+                img.src = im.foto;
+                img.alt = im.titulo;
+                img.loading = 'lazy';
+                img.className = 'w-full block object-cover';
+                img.style.height = '130px';
+                a.appendChild(img);
+              }
+              const corpo = document.createElement('div');
+              corpo.className = 'p-3';
+              const t = document.createElement('div');
+              t.className = 'font-semibold text-sm dark:text-slate-100 leading-snug';
+              t.textContent = im.titulo;
+              corpo.appendChild(t);
+              if (im.bairro) {
+                const b = document.createElement('div');
+                b.className = 'text-[0.82rem] text-muted dark:text-slate-400 mt-0.5';
+                b.textContent = im.bairro;
+                corpo.appendChild(b);
+              }
+              const p = document.createElement('div');
+              p.className = 'text-sm font-bold mt-1';
+              p.style.color = '#098B18';
+              p.textContent = im.preco.toLocaleString('pt-BR', {
+                style: 'currency',
+                currency: 'BRL',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 2,
+              });
+              corpo.appendChild(p);
+              a.appendChild(corpo);
+              grade.appendChild(a);
+            });
+            lista.appendChild(grade);
+          } else if (!g.total) {
+            const v = document.createElement('p');
+            v.className = 'text-sm text-muted dark:text-slate-400 leading-relaxed mt-3';
+            v.textContent =
+              'No momento não há ' +
+              g.vazio +
+              ' à venda. Quando entrar um novo, você recebe a prévia 48 horas antes de ele ir ao ar.';
+            lista.appendChild(v);
+          }
+        });
+        secao.classList.remove('hidden');
+      })
+      .catch(function () {
+        /* sem a lista, o sucesso continua valendo */
+      });
+  }
+
+  document.querySelectorAll('form.captacao-form').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const aside = form.closest('aside');
+      const input = form.querySelector('input[type="email"]') as HTMLInputElement | null;
+      const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+      const rotulo = form.querySelector('.captacao-btn-rotulo');
+      const erro = form.querySelector('.captacao-erro');
+      const email = input ? input.value.trim() : '';
+      if (!email) return;
+      const marcados = form.querySelectorAll<HTMLInputElement>('input[name="tags[]"]:checked');
+      const tags: number[] = Array.from(marcados).map(function (c) {
+        return parseInt(c.value, 10);
+      });
+      const textoOriginal = rotulo ? rotulo.textContent : '';
+      if (btn) btn.disabled = true;
+      if (rotulo) rotulo.textContent = 'Enviando...';
+      if (erro) erro.classList.add('hidden');
+      fetch(API_INSCREVER, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email, tags: tags }),
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Falha no cadastro');
+          form.classList.add('hidden');
+          if (aside) {
+            const sucesso = aside.querySelector('.captacao-sucesso');
+            if (sucesso) sucesso.classList.remove('hidden');
+            montarAtuais(aside, tags);
+          }
+        })
+        .catch(function () {
+          if (btn) btn.disabled = false;
+          if (rotulo) rotulo.textContent = textoOriginal;
+          if (erro) erro.classList.remove('hidden');
+        });
+    });
+  });
+</script>
