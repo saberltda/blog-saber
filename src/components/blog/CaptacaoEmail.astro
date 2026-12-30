@@ -145,38 +145,34 @@ const oferta = OFERTAS[intencao];
   // imoveis atuais do perfil vindos de /api/vip-atuais. Se a busca
   // dos atuais falhar, o sucesso continua valendo sem a lista — a
   // inscricao ja foi feita.
-  var API_INSCREVER = 'https://saber.imb.br/api/kit-inscrever';
-  var API_ATUAIS = 'https://saber.imb.br/api/vip-atuais';
+  const API_INSCREVER = 'https://saber.imb.br/api/kit-inscrever';
+  const API_ATUAIS = 'https://saber.imb.br/api/vip-atuais';
 
-  /**
-   * @param {Element} aside
-   * @param {number[]} tagsSel
-   */
-  function montarAtuais(aside, tagsSel) {
-    var secao = aside.querySelector('.captacao-atuais');
-    var lista = aside.querySelector('.captacao-atuais-lista');
+  function montarAtuais(aside: Element, tagsSel: number[]) {
+    const secao = aside.querySelector('.captacao-atuais');
+    const lista = aside.querySelector('.captacao-atuais-lista');
     if (!secao || !lista) return;
     fetch(API_ATUAIS + '?tags=' + tagsSel.join(','))
       .then(function (r) {
         return r.json();
       })
-      .then(function (/** @type {any} */ d) {
+      .then(function (d: any) {
         if (!d.grupos || !d.grupos.length) return;
-        d.grupos.forEach(function (g) {
+        d.grupos.forEach(function (g: any) {
           if (g.imoveis && g.imoveis.length) {
-            var h = document.createElement('p');
+            const h = document.createElement('p');
             h.className = 'font-semibold text-[0.95rem] dark:text-slate-100 mt-4 mb-2';
             h.textContent = g.rotulo;
             lista.appendChild(h);
-            var grade = document.createElement('div');
+            const grade = document.createElement('div');
             grade.className = 'grid grid-cols-1 sm:grid-cols-2 gap-3';
-            g.imoveis.forEach(function (im) {
-              var a = document.createElement('a');
+            g.imoveis.forEach(function (im: any) {
+              const a = document.createElement('a');
               a.href = im.url;
               a.className =
                 'block rounded-xl border border-gray-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden hover:opacity-90';
               if (im.foto) {
-                var img = document.createElement('img');
+                const img = document.createElement('img');
                 img.src = im.foto;
                 img.alt = im.titulo;
                 img.loading = 'lazy';
@@ -184,19 +180,19 @@ const oferta = OFERTAS[intencao];
                 img.style.height = '130px';
                 a.appendChild(img);
               }
-              var corpo = document.createElement('div');
+              const corpo = document.createElement('div');
               corpo.className = 'p-3';
-              var t = document.createElement('div');
+              const t = document.createElement('div');
               t.className = 'font-semibold text-sm dark:text-slate-100 leading-snug';
               t.textContent = im.titulo;
               corpo.appendChild(t);
               if (im.bairro) {
-                var b = document.createElement('div');
+                const b = document.createElement('div');
                 b.className = 'text-[0.82rem] text-muted dark:text-slate-400 mt-0.5';
                 b.textContent = im.bairro;
                 corpo.appendChild(b);
               }
-              var p = document.createElement('div');
+              const p = document.createElement('div');
               p.className = 'text-sm font-bold mt-1';
               p.style.color = '#098B18';
               p.textContent = im.preco.toLocaleString('pt-BR', {
@@ -211,7 +207,7 @@ const oferta = OFERTAS[intencao];
             });
             lista.appendChild(grade);
           } else if (!g.total) {
-            var v = document.createElement('p');
+            const v = document.createElement('p');
             v.className = 'text-sm text-muted dark:text-slate-400 leading-relaxed mt-3';
             v.textContent =
               'No momento não há ' +
@@ -230,19 +226,19 @@ const oferta = OFERTAS[intencao];
   document.querySelectorAll('form.captacao-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var aside = form.closest('aside');
-      var input = /** @type {HTMLInputElement | null} */ (form.querySelector('input[type="email"]'));
-      var btn = /** @type {HTMLButtonElement | null} */ (form.querySelector('button[type="submit"]'));
-      var rotulo = form.querySelector('.captacao-btn-rotulo');
-      var erro = form.querySelector('.captacao-erro');
-      var email = input ? input.value.trim() : '';
+      const aside = form.closest('aside');
+      const input = form.querySelector('input[type="email"]') as HTMLInputElement | null;
+      const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+      const rotulo = form.querySelector('.captacao-btn-rotulo');
+      const erro = form.querySelector('.captacao-erro');
+      const email = input ? input.value.trim() : '';
       if (!email) return;
-      var tags = Array.prototype.slice
+      const tags: number[] = Array.prototype.slice
         .call(form.querySelectorAll('input[name="tags[]"]:checked'))
-        .map(function (c) {
+        .map(function (c: any) {
           return parseInt(c.value, 10);
         });
-      var textoOriginal = rotulo ? rotulo.textContent : '';
+      const textoOriginal = rotulo ? rotulo.textContent : '';
       if (btn) btn.disabled = true;
       if (rotulo) rotulo.textContent = 'Enviando...';
       if (erro) erro.classList.add('hidden');
@@ -255,7 +251,7 @@ const oferta = OFERTAS[intencao];
           if (!res.ok) throw new Error('Falha no cadastro');
           form.classList.add('hidden');
           if (aside) {
-            var sucesso = aside.querySelector('.captacao-sucesso');
+            const sucesso = aside.querySelector('.captacao-sucesso');
             if (sucesso) sucesso.classList.remove('hidden');
             montarAtuais(aside, tags);
           }
@@ -268,3 +264,4 @@ const oferta = OFERTAS[intencao];
     });
   });
 </script>
+
