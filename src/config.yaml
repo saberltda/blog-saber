@@ -30,3 +30,9 @@ apps:
 i18n:
   language: 'pt-BR'
   textDirection: 'ltr'
+
+analytics:
+  vendors:
+    googleAnalytics:
+      id: 'G-18544RR2PZ'
+      partytown: false
