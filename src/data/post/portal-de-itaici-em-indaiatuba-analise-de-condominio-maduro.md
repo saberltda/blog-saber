@@ -21,6 +21,8 @@ imoveis:
 
 Quem procura Portal de Itaici e Jardim Portal de Itaici procura o mesmo condomínio fechado: o condomínio aparece nos anúncios como Portal de Itaici e o bairro, como Jardim Portal de Itaici. É um condomínio maduro, com vizinhança formada e casas de épocas diferentes — e é isso que você compra ali: sossego pronto, sem passar anos com obra na rua de casa. Em troca, a casa pede uma conferência mais cuidadosa do que a de um condomínio novo, porque cada uma tem a idade e a reforma do seu dono.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Em dezembro de 2026, as casas à venda no condomínio ficam entre R$ 1.300.000 e R$ 1.724.000, na pesquisa que fizemos nos anúncios do mês. A taxa de condomínio desses anúncios fica entre R$ 540 e R$ 750 por mês, e o IPTU, entre R$ 210 e R$ 384 por mês. São valores de anúncio, que a gente confirma casa a casa antes da visita — mas eles já dizem o tamanho da conta mensal de quem mora ali: condomínio e IPTU juntos passam de R$ 750 por mês em boa parte das casas.
 
 O condomínio tem 225 lotes residenciais, segundo laudo de avaliação de janeiro de 2025 que descreve o Jardim Portal de Itaici como loteamento fechado na região leste da cidade, no bairro de Itaici. Os terrenos dos anúncios de dezembro de 2026 ficam entre 300 m² e 401 m², com casas de 3 a 4 dormitórios, em geral com 3 suítes, e área construída entre 180 m² e 290 m². É lote grande para o padrão de hoje, e isso aparece no dia a dia: mais distância entre uma casa e outra, mais jardim, mais sombra de árvore adulta.

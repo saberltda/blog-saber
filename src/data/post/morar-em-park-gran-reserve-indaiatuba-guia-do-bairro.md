@@ -19,6 +19,8 @@ imoveis:
 
 Morar no Park Gran Reserve é morar em condomínio fechado com portaria 24 horas e ronda, e é isso que decide a compra de quem escolhe o bairro: a casa pode ficar vazia no fim de semana, nas férias e na rotina de trabalho sem virar preocupação. Em dezembro de 2026, as casas de 3 quartos no condomínio ficam entre R$ 1,10 milhão e R$ 1,65 milhão, com taxa de condomínio entre R$ 313 e R$ 390 por mês e IPTU entre R$ 123 e R$ 217 por mês. Quem está montando a vida a dois e planejando o primeiro filho encontra ali o pacote completo: rua interna tranquila, área verde preservada dentro do condomínio e comércio, escola e hospital na região em volta.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa morar no Park Gran Reserve em dezembro de 2026

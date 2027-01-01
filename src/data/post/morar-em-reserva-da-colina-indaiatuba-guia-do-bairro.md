@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Reserva da Colina, em Indaiatuba, é comprar lote em condomínio fechado e construir a casa do seu jeito: não é bairro de casas prontas. Em dezembro de 2026, os lotes de 300 m² anunciados no condomínio ficam entre R$ 345 mil e R$ 400 mil, e o lote maior, de 405,58 m², aparece por R$ 507 mil. O condomínio já está pronto para construir, com portaria 24 horas, na Rua João Otto Steffen, no Altos da Bela Vista.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Reserva da Colina em dezembro de 2026

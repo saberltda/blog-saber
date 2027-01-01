@@ -22,6 +22,8 @@ imoveis:
 
 No Vale das Laranjeiras, em Indaiatuba, você compra silêncio de verdade — e paga por ele em manutenção. Em dezembro de 2026, as chácaras prontas anunciadas no condomínio ficam entre R$ 1,58 milhão e R$ 3,9 milhões, quase todas em terrenos de cerca de 3.000 m², com taxa de condomínio anunciada entre R$ 250 e R$ 450 por mês (R$ 445 aparece na maioria dos anúncios) e IPTU anunciado entre R$ 380 e R$ 600 por mês. É moradia fixa com alma de chácara, na região de Itaici, com portaria 24 horas e saída para a Rodovia Santos Dumont (SP-075). Quem não tem disposição — ou orçamento — para cuidar de 3.000 m² não deve comprar aqui, por mais bonita que a visita seja.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este texto é para quem já mora em casa ou apartamento na cidade e está pesando a troca por espaço: família que quer quintal de verdade, árvore grande e distância do vizinho, e que usa a rodovia no dia a dia. Na nossa prática, quem compra no Vale das Laranjeiras costuma trabalhar com Viracopos e Campinas no caminho, ou trabalhar de casa e trocar o centro pelo sossego. É para essa rotina que o condomínio funciona.
 
 ## Os números de dezembro de 2026

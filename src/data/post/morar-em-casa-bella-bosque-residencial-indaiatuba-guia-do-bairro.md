@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Casa Bella Bosque Residencial é morar em condomínio fechado pequeno e arborizado de Indaiatuba, na Avenida João Ambiel, com portaria e bosque privativo. Em dezembro de 2026, as casas de 3 quartos anunciadas no condomínio ficam entre R$ 980 mil e R$ 1,305 milhão, com taxa de condomínio anunciada entre R$ 500 e R$ 655 por mês. A nossa posição é direta: o motivo número um de quem compra aqui é a segurança do condomínio fechado, que trabalha justamente quando a casa está vazia — e, neste condomínio, ela vem com poucas casas e muito verde, não com um condomínio gigante.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Casa Bella Bosque Residencial em dezembro de 2026
