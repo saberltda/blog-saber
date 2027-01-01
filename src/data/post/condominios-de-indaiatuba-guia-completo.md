@@ -71,15 +71,15 @@ Faixa dos anúncios ativos conferidos em 1º de janeiro de 2027. Onde a faixa é
 
 **Lagos de Shanadu** — É o condomínio das casas de campo em lotes amplos, para quem quer distância do vizinho e silêncio, não comércio na esquina. O [guia do Lagos de Shanadu](https://saber.imb.br/blog/morar-em-lagos-de-shanadu-indaiatuba-o-que-conferir-antes-de-comprar/) lista o que conferir antes de comprar. Hoje: 1 casa, R$ 3,5 milhões.
 
-**Parque Villa dos Pinheiros** — Loteamento fechado com lotes e casas. Hoje tem do lote de R$ 1.277.000 à casa de R$ 4.870.000, com taxa de condomínio de R$ 1.450 a R$ 1.725 por mês nos anúncios atuais. Guia individual a caminho neste guia.
+**Parque Villa dos Pinheiros** — Loteamento fechado com lotes e casas. Hoje tem do lote de R$ 1.277.000 à casa de R$ 4.870.000, com taxa de condomínio de R$ 1.450 a R$ 1.725 por mês nos anúncios atuais. [Guia individual](https://saber.imb.br/blog/morar-em-parque-villa-dos-pinheiros-indaiatuba-guia-do-bairro/).
 
-**Jardim Vila Paradiso** — Condomínio residencial fechado, com os dois anúncios de hoje entre R$ 2.561.539 e R$ 2.664.001. Guia individual a caminho neste guia.
+**Jardim Vila Paradiso** — Condomínio residencial fechado, com os dois anúncios de hoje entre R$ 2.561.539 e R$ 2.664.001. [Guia individual](https://saber.imb.br/blog/morar-em-jardim-vila-paradiso-indaiatuba-guia-do-bairro/).
 
 **Jardins do Golfe** — O condomínio que leva o golfe no nome e na rotina de quem mora nele. Hoje não temos anúncio ativo nele: quem tem casa aí e quer vender, este guia explica como a gente trabalha no fim da página.
 
 **Residencial Vale das Laranjeiras** — Chácaras e casas de campo, para quem quer terra e rotina de sítio com portaria. O texto que já temos conta a [vida no Vale das Laranjeiras](https://saber.imb.br/blog/vale-das-laranjeiras-em-indaiatuba-chacara-e-logistica/). Hoje, sem anúncio nosso ativo.
 
-**Residencial Maria Dulce, Residencial Terra Nobre, Residencial Evidências e Jardim Vista Verde** — Quatro condomínios com casa anunciada hoje entre R$ 1.950.000 e R$ 2.202.924. No Evidências, a taxa de condomínio do anúncio é R$ 370 por mês e o IPTU, R$ 172 por mês; no Vista Verde, taxa de R$ 778 e IPTU de R$ 387 por mês. Guias individuais a caminho neste guia.
+**Residencial Maria Dulce, Residencial Terra Nobre, Residencial Evidências e Jardim Vista Verde** — Quatro condomínios com casa anunciada hoje entre R$ 1.950.000 e R$ 2.202.924. No Evidências, a taxa de condomínio do anúncio é R$ 370 por mês e o IPTU, R$ 172 por mês; no Vista Verde, taxa de R$ 778 e IPTU de R$ 387 por mês. Guias individuais: [Maria Dulce](https://saber.imb.br/blog/morar-em-residencial-maria-dulce-indaiatuba-guia-do-bairro/), [Evidências](https://saber.imb.br/blog/morar-em-residencial-evidencias-indaiatuba-guia-do-bairro/) e [Vista Verde](https://saber.imb.br/blog/morar-em-jardim-vista-verde-indaiatuba-guia-do-bairro/).
 
 **Maison Blanche, Maison Du Parc, Villa Romana, Residencial Mantova e Residencial Santa Clara** — Condomínios fechados de casas já conhecidos de quem procura alto padrão em Indaiatuba. Hoje não temos anúncio ativo em nenhum deles; entram neste guia com a ficha em pesquisa, e o texto individual sai quando a ficha estiver completa, sem chute.
 
@@ -95,19 +95,19 @@ Quem quer casa nova, sem reforma, olha primeiro para esta faixa. São os condom�
 
 **Casa Bella Bosque Residencial** — Lançamento de casas de 3 quartos entre R$ 980 mil e R$ 1,305 milhão, a entrada mais barata de casa nova em condomínio fechado neste guia. O [guia do Casa Bella](https://saber.imb.br/blog/morar-em-casa-bella-bosque-residencial-indaiatuba-guia-do-bairro/) separa o que já está pronto do que é obra.
 
-**Jardim Residencial Dona Maria José** — 3 casas hoje, de R$ 1.750.000 a R$ 2.480.000. A própria Prefeitura trata o loteamento como condomínio. Guia individual a caminho neste guia.
+**Jardim Residencial Dona Maria José** — 3 casas hoje, de R$ 1.750.000 a R$ 2.480.000. A própria Prefeitura trata o loteamento como condomínio. [Guia individual](https://saber.imb.br/blog/morar-em-jardim-residencial-dona-maria-jose-indaiatuba-guia-do-bairro/).
 
 **Jardim Residencial Dona Maria Cândida** — Loteamento fechado grande, com 4 anúncios hoje de R$ 824.598 a R$ 2.195.000: é dos condomínios com mais variedade de preço da cidade, de lote e casa menor a casa grande. O [guia do Dona Maria Cândida](https://saber.imb.br/blog/morar-em-jardim-residencial-dona-maria-candida-indaiatuba-guia-do-bairro/) destrincha os dois lados.
 
-**Residencial Milano** — 2 casas hoje, de R$ 1.597.000 a R$ 1.750.000. Guia individual a caminho neste guia.
+**Residencial Milano** — 2 casas hoje, de R$ 1.597.000 a R$ 1.750.000. [Guia individual](https://saber.imb.br/blog/morar-em-residencial-milano-indaiatuba-guia-do-bairro/).
 
 **Jardins Di Roma** — Casa de hoje a R$ 1.775.324 e o [guia dos Jardins Di Roma](https://saber.imb.br/blog/morar-em-jardins-di-roma-indaiatuba-guia-do-bairro/) já publicado.
 
-**Jardim Piemonte** — 2 anúncios hoje, de R$ 532.000 a R$ 1.623.154: a faixa larga mostra que o condomínio mistura lote, casa menor e casa grande. Guia individual a caminho neste guia.
+**Jardim Piemonte** — 2 anúncios hoje, de R$ 532.000 a R$ 1.623.154: a faixa larga mostra que o condomínio mistura lote, casa menor e casa grande. [Guia individual](https://saber.imb.br/blog/morar-em-jardim-piemonte-indaiatuba-guia-do-bairro/).
 
-**Jardim Residencial Villa Suíça, Jardim Montreal Residence, Palm Tree Residence, Village Terras de Indaiá e Maria Bonita** — Casas anunciadas hoje entre R$ 686.493 (Maria Bonita) e R$ 1.826.048 (Villa Suíça). Guias individuais a caminho neste guia.
+**Jardim Residencial Villa Suíça, Jardim Montreal Residence, Palm Tree Residence, Village Terras de Indaiá e Maria Bonita** — Casas anunciadas hoje entre R$ 686.493 (Maria Bonita) e R$ 1.826.048 (Villa Suíça). Guias individuais: [Villa Suíça](https://saber.imb.br/blog/morar-em-jardim-residencial-villa-suica-indaiatuba-guia-do-bairro/), [Montreal Residence](https://saber.imb.br/blog/morar-em-jardim-montreal-residence-indaiatuba-guia-do-bairro/), [Palm Tree Residence](https://saber.imb.br/blog/morar-em-palm-tree-residence-indaiatuba-guia-do-bairro/), [Village Terras de Indaiá](https://saber.imb.br/blog/morar-em-village-terras-de-indaia-indaiatuba-guia-do-bairro/) e [Maria Bonita](https://saber.imb.br/blog/morar-em-maria-bonita-indaiatuba-guia-do-bairro/).
 
-**Residencial London Park** — 3 anúncios hoje, de R$ 370.000 a R$ 1.995.000, a faixa mais larga deste guia: entram lote e casa no mesmo condomínio, com 2 lotes de R$ 370 mil e R$ 430 mil e uma casa de R$ 1.995.000. Guia individual a caminho neste guia.
+**Residencial London Park** — 3 anúncios hoje, de R$ 370.000 a R$ 1.995.000, a faixa mais larga deste guia: entram lote e casa no mesmo condomínio, com 2 lotes de R$ 370 mil e R$ 430 mil e uma casa de R$ 1.995.000. [Guia individual](https://saber.imb.br/blog/morar-em-residencial-london-park-indaiatuba-guia-do-bairro/).
 
 **Jardim Residencial Dona Lucilla** — Casa de hoje a R$ 2.536.177. O texto que já temos conta o [estilo de vida no Dona Lucilla](https://saber.imb.br/blog/estilo-de-vida-e-territorio-jardim-residencial-dona-lucilla/).
 
@@ -117,21 +117,21 @@ Quem quer casa nova, sem reforma, olha primeiro para esta faixa. São os condom�
 
 Quem compra lote compra tempo: o terreno entra agora, a casa vem depois, e o lote paga taxa de condomínio e IPTU todo mês, mesmo vazio. O texto [lotes em condomínio: o que custa todo mês](https://saber.imb.br/blog/comprar-lote-em-condominio-em-indaiatuba-custos-e-liquidez/) faz essa conta em detalhe.
 
-**Jardim Residencial Monte Carmelo** — Loteamento fechado aprovado por decreto de 2025, com 1.051 lotes: é o lote em condomínio mais barato da cidade neste guia, R$ 145.000 no anúncio de hoje. Guia individual a caminho neste guia.
+**Jardim Residencial Monte Carmelo** — Loteamento aberto aprovado por decreto de 2025, com 1.051 lotes: é o lote mais barato da cidade neste guia, R$ 145.000 no anúncio de hoje, sem taxa de condomínio. [Guia individual do Monte Carmelo](https://saber.imb.br/blog/morar-em-jardim-residencial-monte-carmelo-indaiatuba-guia-do-bairro/).
 
-**Jardim Park Vista Real** — Lote de hoje a R$ 325.000. Guia individual a caminho neste guia.
+**Jardim Park Vista Real** — Lote de hoje a R$ 325.000. [Guia individual](https://saber.imb.br/blog/morar-em-jardim-park-vista-real-indaiatuba-guia-do-bairro/).
 
 **Residencial Reserva da Colina** — 2 lotes hoje, de R$ 373.000 a R$ 509.812, e o [guia da Reserva da Colina](https://saber.imb.br/blog/morar-em-reserva-da-colina-indaiatuba-guia-do-bairro/) já publicado.
 
-**Residencial Casa do Lago** — Lote de hoje a R$ 450.000. Guia individual a caminho neste guia.
+**Residencial Casa do Lago** — Lote de hoje a R$ 450.000. [Guia individual](https://saber.imb.br/blog/morar-em-residencial-casa-do-lago-indaiatuba-guia-do-bairro/).
 
-**Reserva Petrus** — Lote de hoje a R$ 498.000. Guia individual a caminho neste guia.
+**Reserva Petrus** — Lote de hoje a R$ 498.000. [Guia individual](https://saber.imb.br/blog/morar-em-reserva-petrus-indaiatuba-guia-do-bairro/).
 
-**Jardim Residencial Ravello** — Loteamento fechado aprovado por decreto de 2024, com 710 lotes; lote de hoje a R$ 714.000. Guia individual a caminho neste guia.
+**Jardim Residencial Ravello** — Loteamento fechado aprovado por decreto de 2024, com 710 lotes; lote de hoje a R$ 714.000. [Guia individual](https://saber.imb.br/blog/morar-em-jardim-residencial-ravello-indaiatuba-guia-do-bairro/).
 
-**Terra Magna** — Condomínio fechado com os dois lados hoje: lote de R$ 472.635 e casa de R$ 1.490.000. Guia individual a caminho neste guia.
+**Terra Magna** — Condomínio fechado com os dois lados hoje: lote de R$ 472.635 e casa de R$ 1.490.000. [Guia individual](https://saber.imb.br/blog/morar-em-terra-magna-indaiatuba-guia-do-bairro/).
 
-**Terras de Itaici** — Anúncio de hoje a R$ 750.000, na região de Itaici, a dos lotes amplos e da rotina de estrada curta. Guia individual a caminho neste guia.
+**Terras de Itaici** — Anúncio de hoje a R$ 750.000, na região de Itaici, a dos lotes amplos e da rotina de estrada curta. [Guia individual](https://saber.imb.br/blog/morar-em-terras-de-itaici-indaiatuba-guia-do-bairro/).
 
 ## Itaici e o lado das chácaras
 
@@ -147,7 +147,7 @@ Itaici é a região dos lotes grandes, das chácaras e do silêncio, a minutos d
 
 ## Prédios: condomínio também é apartamento
 
-Quem procura apartamento em condomínio com portaria olha para estes dois, com anúncio nosso hoje: **Central Park**, na Cidade Nova, apartamento de R$ 913.024, e **Village Azaleia**, no Jardim Juliana, apartamento de R$ 324.631. São a porta de entrada do condomínio com portaria para quem não quer casa nem lote. Guias individuais a caminho neste guia.
+Quem procura apartamento em condomínio com portaria olha para estes dois, com anúncio nosso hoje: **Central Park**, na Cidade Nova, apartamento de R$ 913.024, e **Village Azaleia**, no Jardim Juliana, apartamento de R$ 324.631. São a porta de entrada do condomínio com portaria para quem não quer casa nem lote. Guias individuais: [Central Park](https://saber.imb.br/blog/morar-em-central-park-indaiatuba-guia-do-condominio/) e [Village Azaleia](https://saber.imb.br/blog/morar-em-village-azaleia-indaiatuba-guia-do-condominio/).
 
 ## Os condomínios sem anúncio nosso hoje
 
