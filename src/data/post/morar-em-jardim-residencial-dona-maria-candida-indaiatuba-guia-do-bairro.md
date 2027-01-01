@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardim Residencial Dona Maria Cândida é morar em condomínio fechado em Indaiatuba, com portaria 24 horas, em ruas novas de casas térreas e lotes de 300 m². Em dezembro de 2026, a casa de 3 quartos no bairro fica entre R$ 2.050.000 e R$ 2.280.000, com taxa de condomínio de R$ 250 por mês, e o lote de 300 m² fica entre R$ 600 mil e R$ 640 mil. A nossa posição é direta: quem compra aqui compra, primeiro, segurança — a portaria e o perímetro fechado trabalhando também quando a casa está vazia — e escolhe entre a casa pronta, para mudar logo, e o lote, para construir a casa do jeito da família.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra. Se a sua dúvida for só a conta do mês, a gente já tratou dela em [casa em condomínio em Indaiatuba vale a taxa](https://saber.imb.br/blog/casa-em-condominio-em-indaiatuba-vale-a-taxa/); aqui o assunto é o bairro inteiro.
 
 ## Quanto custa comprar no Jardim Residencial Dona Maria Cândida em dezembro de 2026

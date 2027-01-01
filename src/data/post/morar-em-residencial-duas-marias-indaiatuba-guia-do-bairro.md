@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Residencial Duas Marias é morar em casa grande, em lote a partir de 360 m², dentro de condomínio fechado com portaria 24 horas na região da Vila Suíça, em Indaiatuba. Em dezembro de 2026, as casas anunciadas no condomínio ficam entre R$ 2,79 milhões e R$ 4,65 milhões, quase todas de 3 e 4 quartos. É compra de alto padrão, e a conta de todo mês, a taxa de condomínio, vai de R$ 631 a R$ 890.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Residencial Duas Marias em dezembro de 2026

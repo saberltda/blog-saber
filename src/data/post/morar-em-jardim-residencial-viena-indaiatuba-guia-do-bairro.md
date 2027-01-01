@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardim Residencial Viena é morar em condomínio fechado de casas novas em Indaiatuba, com terreno de 250 m² e portaria. Em dezembro de 2026, as casas de 3 quartos anunciadas no condomínio ficam entre R$ 1,29 milhão e R$ 1,55 milhão, com taxa de condomínio anunciada entre R$ 260 e R$ 564 por mês. A nossa posição é direta: o motivo número um de quem compra aqui é a segurança do condomínio fechado, que trabalha justamente quando a casa está vazia — a taxa de condomínio é o preço dessa estrutura, e ela entra na conta antes da visita.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Jardim Residencial Viena em dezembro de 2026

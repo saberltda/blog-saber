@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardins di Roma é morar em condomínio fechado com portaria 24 horas, e é isso que decide a compra de quem escolhe o lugar: a casa pode ficar vazia durante o dia, no fim de semana e nas férias sem virar preocupação. Em dezembro de 2026, as casas à venda no condomínio ficam entre R$ 1,45 milhão e R$ 2,70 milhões, prontas para morar, e quem prefere construir encontra lote a partir de R$ 530 mil. É um condomínio formado, com casas moradas e rua viva, na região do Jardim Bela Vista, perto do Parque Ecológico.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Jardins di Roma em dezembro de 2026

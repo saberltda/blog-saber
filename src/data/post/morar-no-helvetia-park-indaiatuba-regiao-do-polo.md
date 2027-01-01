@@ -20,6 +20,8 @@ imoveis:
 
 Se você joga polo, monta ou acompanha quem monta, morar no Helvetia Park coloca essa rotina dentro da sua semana, e não só no fim de semana. O condomínio fica na região Helvétia, a mesma do Helvetia Polo Country Club, o clube de polo mais tradicional do Brasil. Na nossa prática, é essa vizinhança que faz o Helvetia Park ser procurado por quem vive o mundo do cavalo, e não só pelo tamanho das casas.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 O preço acompanha esse nível. Em dezembro de 2026, as casas à venda no Helvetia Park I e no Helvetia Park II, na lista da Imobiliária Saber, ficam entre R$ 3.540.000 e R$ 3.990.000. É compra de alto padrão, para quem já decidiu que Indaiatuba é a base da família e do esporte.
 
 Quem mantém cavalo em cocheira longe sabe a conta. A convivência vira visita marcada, o treino vira programa de sábado e qualquer imprevisto com o animal vira uma viagem. Morar na região do clube muda essa conta: o campo, a academia de polo e os torneios passam a fazer parte do caminho de casa.

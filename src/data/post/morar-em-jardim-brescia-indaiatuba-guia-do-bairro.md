@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardim Bréscia é morar em condomínio fechado, e é a segurança que decide essa compra: portaria 24 horas e a casa fechada sem preocupação quando a família viaja ou passa o dia fora. Em dezembro de 2026, as casas de 3 quartos no condomínio ficam entre R$ 970 mil e R$ 1,69 milhão, com taxa de condomínio entre R$ 436 e R$ 523 por mês. Quem escolhe o Bréscia paga essa faixa para juntar casa térrea ou sobrado, lote de 200 m² e portaria, sem sair de Indaiatuba.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros), onde a gente reúne, bairro por bairro, o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Jardim Bréscia em dezembro de 2026

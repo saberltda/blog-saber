@@ -22,6 +22,8 @@ imoveis:
 
 No Villaggio di Itaici, em Indaiatuba, a ordem certa para pesar a compra é esta: primeiro a segurança do condomínio fechado, com portaria 24 horas — é ela que trabalha quando a casa está vazia. Depois, o silêncio das ruas internas, que vem do pouco trânsito de passagem, e não de promessa de microclima. Em dezembro de 2026, as casas anunciadas no condomínio ficam entre R$ 760 mil e R$ 1,2 milhão, com taxa de condomínio entre R$ 288 e R$ 450 por mês e IPTU entre R$ 112 e R$ 215 por mês.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 O texto antigo colocava o microclima no centro, sem medição nenhuma. A correção desta atualização é de tese: temperatura de rua arborizada não se mede em visita, e nenhum anúncio de dezembro de 2026 traz esse dado. O que dá para conferir, e o que decide a compra na prática, é segurança, taxa de condomínio e o caminho até o comércio de Itaici. Este texto é para quem está comparando o Villaggio com os outros condomínios fechados da região.
 
 ## Os números do Villaggio di Itaici em dezembro de 2026

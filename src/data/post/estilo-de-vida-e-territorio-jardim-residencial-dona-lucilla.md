@@ -21,6 +21,8 @@ imoveis:
 
 Morar no Jardim Residencial Dona Lucilla, em Indaiatuba, é morar em condomínio fechado colado no Parque Ecológico, com rua calma para caminhar e casa grande por perto de R$ 2 milhões. Em dezembro de 2026, as casas anunciadas no bairro ficam entre R$ 1.980.000 e R$ 3.495.000, com a maior parte das casas de 3 quartos entre R$ 1.980.000 e R$ 2.400.000. A taxa de condomínio anunciada fica entre R$ 313 e R$ 507 por mês, e o IPTU, entre cerca de R$ 287 e R$ 590 por mês, conforme a casa.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 É uma faixa de quem já tem casa e quer trocar por condomínio fechado consolidado, ou de quem vem de fora e quer chegar a um bairro pronto, sem esperar rua e comércio nascerem. Não é faixa de primeira casa, e o texto não finge que é.
 
 Hoje a Imobiliária Saber não tem casa à venda dentro do Dona Lucilla na sua lista. O bloco no fim desta página mostra, por isso, casas em condomínio fechado em outros bairros de Indaiatuba, com o aviso na tela. Quem procura este bairro específico pode falar com a gente: casa no Dona Lucilla entra e sai do mercado, e a busca por ele é parte do nosso trabalho de captação.

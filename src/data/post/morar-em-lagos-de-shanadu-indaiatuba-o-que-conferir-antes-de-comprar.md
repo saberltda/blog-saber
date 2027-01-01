@@ -20,6 +20,8 @@ imoveis:
 
 Quem compra no Lagos de Shanadu, em Indaiatuba, compra segurança em duas camadas: a portaria do condomínio fechado e o tamanho do terreno, com casas em lotes de 5.200 m² a 6.000 m², longe da rua e do vizinho. Em dezembro de 2026, as casas anunciadas no condomínio ficam entre R$ 2 milhões e R$ 6,5 milhões, a maior parte entre R$ 3,19 milhões e R$ 4,6 milhões, com taxa de condomínio entre R$ 1.550 e R$ 1.840 por mês e IPTU em torno de R$ 500 a R$ 650 por mês. É um dos condomínios mais caros de manter da cidade — e quem compra ali sabe disso, porque o que a taxa protege é justamente a casa grande em terreno grande.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este texto é para quem está no topo da busca: já decidiu pelo condomínio fechado, quer terreno de chácara sem sair da cidade e compara o Lagos de Shanadu com os condomínios de lotes comuns. Na nossa prática, o comprador daqui viaja, passa dias fora e quer fechar a porta sem transformar a casa vazia em preocupação. É esse o centro: em condomínio fechado, o motivo número um da compra é a segurança, e aqui ela se soma ao espaço.
 
 ## Os números do condomínio em dezembro de 2026

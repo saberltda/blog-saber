@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardim Indaiatuba Golf custa, por mês, um valor que dá para saber antes de assinar: em dezembro de 2026, nas casas anunciadas no condomínio, a taxa de condomínio fica entre R$ 1.000 e R$ 1.384,50 por mês, e o IPTU entre cerca de R$ 240 e R$ 630 por mês. Somados, os dois ficam entre cerca de R$ 1.500 e R$ 1.910 por mês. É esse número, e não só o preço da casa, que diz se a troca de vida cabe no seu mês.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 As casas anunciadas no condomínio em dezembro de 2026 ficam entre R$ 3.200.000 e R$ 5.200.000, com 242 m² a 437 m² de área construída em terrenos de cerca de 1.000 m². Quem está saindo de uma capital e diminuindo o ritmo de trabalho costuma olhar primeiro o preço. Na nossa prática, quem acerta essa compra olha primeiro o custo fixo: é ele que continua quando a renda muda de tamanho, e é ele que aparece todo mês, sem pedir licença, durante todos os anos em que a pessoa morar ali.
 
 Este texto é para essa pessoa: quem já tem o valor da casa, está mudando o ritmo de trabalho e quer morar num lugar onde o gasto de todo mês não vira surpresa. Quem ainda está juntando o valor, ou quem procura a primeira casa, está em outra faixa e em outra conversa — e tudo bem, porque misturar as duas contas é o que gera compra errada.

@@ -18,6 +18,8 @@ imoveis:
 
 Morar no Jardim Residencial Terra Nobre é morar em condomínio fechado em Indaiatuba, com portaria 24 horas e só 99 lotes. Em dezembro de 2026, as casas anunciadas no condomínio ficam entre R$ 1.110.000 e R$ 2.190.000, e a taxa de condomínio fica entre R$ 590 e R$ 721 por mês. A nossa posição é direta: o motivo real de quem compra no Terra Nobre é a segurança de um condomínio fechado pequeno, que continua trabalhando quando a casa está vazia — o lazer é complemento, não é o centro da compra.
 
+Este guia faz parte do [guia completo de condomínios de Indaiatuba](https://saber.imb.br/blog/condominios-de-indaiatuba-guia-completo/), que reúne todos os condomínios da cidade com faixa de preço atual e perfil de cada um.
+
 Este guia faz parte dos [guias de bairro de Indaiatuba](https://saber.imb.br/blog/bairros/), onde a gente reúne bairro por bairro o que realmente muda a decisão de compra.
 
 ## Quanto custa comprar no Terra Nobre em dezembro de 2026
